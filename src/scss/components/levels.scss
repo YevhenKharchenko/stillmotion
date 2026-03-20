@@ -1,0 +1,193 @@
+.levels-section {
+  background: #404040;
+
+  @include media(desktop) {
+  }
+}
+
+.levels-bg-wrapper {
+  padding-top: 64px;
+  padding-bottom: 64px;
+  max-width: 375px;
+  margin-left: auto;
+  margin-right: auto;
+
+  @include media(desktop) {
+    padding-top: 104px;
+    padding-bottom: 104px;
+    max-width: 1440px;
+  }
+}
+
+.levels-container {
+  @include media(desktop) {
+  }
+}
+
+.levels-content-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  @include media(desktop) {
+    flex-direction: row;
+    align-items: stretch;
+    justify-content: space-between;
+  }
+}
+
+.levels-title {
+  color: #fefefe;
+
+  @include media(desktop) {
+  }
+}
+
+.levels-subtitle {
+  color: #fefefe;
+
+  @include media(desktop) {
+    max-width: 416px;
+  }
+}
+
+.levels-top-wrapper {
+  padding: 40px 16px 188px;
+  background-image: url(../img/levels/levels-top-bg-mob.jpg);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+
+  @include media(desktop) {
+    padding: 40px 24px;
+    width: 100%;
+    max-width: 640px;
+    background-image: url(../img/levels/levels-top-bg-desk.jpg);
+  }
+}
+
+.levels-top-title {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.4;
+  color: #404040;
+  margin-bottom: 24px;
+
+  @include media(desktop) {
+    font-size: 24px;
+  }
+}
+
+.levels-list {
+  list-style-type: disc;
+  padding-left: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #555;
+
+  @include media(desktop) {
+  }
+}
+
+.levels-list-item {
+  @include media(desktop) {
+  }
+}
+
+.levels-item-text {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #555;
+
+  @include media(desktop) {
+    font-size: 18px;
+  }
+}
+
+.levels-bottom-wrapper {
+  padding: 40px 16px;
+  background-image: url(../img/levels/levels-bottom-bg-mob.jpg);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+
+  @include media(desktop) {
+    padding: 40px;
+    width: 100%;
+    max-width: 640px;
+    background-image: url(../img/levels/levels-bottom-bg-desk.jpg);
+  }
+}
+
+.levels-bottom-title {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.4;
+  color: #fefefe;
+  margin-bottom: 24px;
+
+  @include media(desktop) {
+    font-size: 24px;
+  }
+}
+
+.levels-bottom-text {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #fefefe;
+  max-width: 235px;
+  margin-bottom: 32px;
+
+  @include media(desktop) {
+    font-size: 18px;
+    max-width: 376px;
+    margin-bottom: 276px;
+  }
+}
+
+.levels-bottom-list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  align-items: center;
+
+  @include media(desktop) {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+.levels-bottom-item {
+  background: #d9ff42;
+  border-radius: 50px;
+  padding: 8px;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  max-width: 93px;
+
+  @include media(desktop) {
+    width: 100%;
+    max-width: 170px;
+  }
+}
+
+.levels-bottom-item-text {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #404040;
+
+  @include media(desktop) {
+    font-size: 18px;
+  }
+}

@@ -1,0 +1,111 @@
+.features-section {
+  background: #eeeede;
+
+  @include media(desktop) {
+  }
+}
+
+.features-bg-wrapper {
+  padding-top: 64px;
+  padding-bottom: 64px;
+  max-width: 375px;
+  margin-left: auto;
+  margin-right: auto;
+
+  @include media(desktop) {
+    padding-top: 104px;
+    padding-bottom: 104px;
+    max-width: 1440px;
+  }
+}
+
+.features-container {
+  @include media(desktop) {
+  }
+}
+
+.features-content-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+
+  @include media(desktop) {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: stretch;
+  }
+}
+
+.features-title {
+  @include media(desktop) {
+  }
+}
+
+.features-subtitle {
+  @include media(desktop) {
+    max-width: 640px;
+  }
+}
+
+.features-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: start;
+  gap: 32px;
+
+  @include media(desktop) {
+    max-width: 640px;
+  }
+}
+
+.features-list-item {
+  padding: 24px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  max-width: 155px;
+
+  @include media(desktop) {
+    max-width: 304px;
+  }
+}
+
+.features-icon-wrapper {
+  border: 1.25px solid #555;
+  border-radius: 5px;
+  min-width: 40px;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  @include media(desktop) {
+  }
+}
+
+.features-icon {
+  @include media(desktop) {
+  }
+}
+
+.features-item-text {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.4;
+  color: #404040;
+
+  @include media(desktop) {
+    font-size: 24px;
+  }
+}
+
+.features-img {
+  @include media(desktop) {
+    min-width: 640px;
+  }
+}

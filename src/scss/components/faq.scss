@@ -1,4 +1,6 @@
 .faq-section {
+  background: #404040;
+
   @include media(desktop) {
   }
 }
@@ -16,8 +18,6 @@
 }
 
 .faq-container {
-  padding: 0;
-
   @include media(desktop) {
   }
 }
@@ -26,37 +26,32 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 24px;
+  gap: 40px;
 
   @include media(desktop) {
     flex-direction: row;
-    justify-content: end;
     align-items: start;
     gap: 64px;
   }
 }
 
 .faq-text-wrapper {
-  padding: 0 16px;
-
   @include media(desktop) {
-    padding: 0;
-    max-width: 749px;
+    max-width: 528px;
   }
 }
 
 .faq-title {
+  color: #fefefe;
+
   @include media(desktop) {
   }
 }
 
 .faq-subtitle {
-  text-align: left;
-  margin-bottom: 24px;
+  color: #fefefe;
 
   @include media(desktop) {
-    max-width: max-content;
-    margin-left: 0;
   }
 }
 
@@ -71,8 +66,9 @@
 }
 
 .faq-list-item {
-  border: 1px solid #74d4df;
-  padding: 19px 15px;
+  border-bottom: 1px solid #fff;
+  padding-top: 20px;
+  padding-bottom: 19px;
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -97,15 +93,15 @@
 }
 
 .faq-btn-text {
-  font-family: 'Inter', sans-serif;
-  font-weight: 500;
-  font-size: 18px;
-  line-height: 1.8;
-  color: #fff;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #fefefe;
   text-align: left;
 
   @include media(desktop) {
-    font-size: 20px;
+    font-size: 18px;
   }
 }
 
@@ -128,12 +124,12 @@
 }
 
 .faq-bottom-text {
-  font-family: 'Inter', sans-serif;
+  font-family: 'Manrope', sans-serif;
   font-weight: 400;
   font-size: 16px;
-  line-height: 1.8;
-  color: #dfdfdf;
-  max-width: 287px;
+  line-height: 1.4;
+  color: #fefefe;
+  max-width: 319px;
   max-height: 0;
   overflow: hidden;
   transition: all 0.3s ease-in-out;
@@ -141,7 +137,7 @@
 
   @include media(desktop) {
     font-size: 18px;
-    max-width: 693px;
+    max-width: 504px;
   }
 }
 
@@ -155,7 +151,7 @@
 }
 
 .faq-list-item.faq-open .faq-toggle-symbol {
-  transform: rotate(-90deg);
+  transform: rotate(-180deg);
 }
 
 .faq-list-item.faq-open {
@@ -166,6 +162,6 @@
 
 .faq-img {
   @include media(desktop) {
-    min-width: 563px;
+    min-width: 720px;
   }
 }

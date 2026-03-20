@@ -1,25 +1,19 @@
 .system-section {
   @include media(desktop) {
-    background: none;
   }
 }
 
 .system-bg-wrapper {
   padding-top: 64px;
-  padding-bottom: 145px;
+  padding-bottom: 64px;
   max-width: 375px;
   margin-left: auto;
   margin-right: auto;
-  background-image: url(../img/system/system-bg-mob.jpg);
-  background-repeat: no-repeat;
-  background-position: top center;
-  background-size: cover;
 
   @include media(desktop) {
     padding-top: 104px;
     padding-bottom: 104px;
     max-width: 1440px;
-    background-image: url(../img/system/system-bg-desk.jpg);
   }
 }
 
@@ -34,37 +28,13 @@
 }
 
 .system-title {
-  text-align: center;
-
   @include media(desktop) {
   }
 }
 
 .system-subtitle {
-  margin-bottom: 24px;
-
   @include media(desktop) {
-    max-width: 682px;
-    margin-left: auto;
-    margin-right: auto;
-  }
-}
-
-.system-text {
-  font-family: 'Inter', sans-serif;
-  font-weight: 400;
-  font-size: 16px;
-  line-height: 1.8;
-  text-align: center;
-  color: #dfdfdf;
-  margin-bottom: 40px;
-
-  @include media(desktop) {
-    font-size: 18px;
-    max-width: 610px;
-    margin-left: auto;
-    margin-right: auto;
-    margin-bottom: 64px;
+    max-width: 476px;
   }
 }
 
@@ -72,20 +42,150 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 64px;
+  gap: 24px;
+  margin-bottom: 40px;
 
   @include media(desktop) {
     flex-direction: row;
     justify-content: center;
-    gap: 88px;
+    align-items: start;
+    margin-bottom: 64px;
   }
 }
 
 .system-list-item {
+  padding: 0 24px;
+  display: flex;
+  flex-direction: column;
+
+  @include media(desktop) {
+  }
+}
+
+.system-icon-wrapper {
+  border: 1.25px solid #555;
+  border-radius: 5px;
+  min-width: 40px;
+  width: 40px;
+  height: 40px;
   display: flex;
   justify-content: center;
   align-items: center;
+  margin-bottom: 16px;
 
   @include media(desktop) {
+  }
+}
+
+.system-icon {
+  @include media(desktop) {
+  }
+}
+
+.system-item-title {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.4;
+  color: #404040;
+  margin-bottom: 24px;
+
+  @include media(desktop) {
+    font-size: 24px;
+  }
+}
+
+.system-item-text {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #404040;
+
+  @include media(desktop) {
+    font-size: 18px;
+  }
+}
+
+.system-bottom-wrapper {
+  padding: 40px 16px;
+  background-image: url(../img/system/system-bg-mob.jpg);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+
+  @include media(desktop) {
+    padding: 187px 64px;
+    background-image: url(../img/system/system-bg-desk.jpg);
+  }
+}
+
+.system-bottom-text {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.4;
+  color: #fefefe;
+  margin-bottom: 33px;
+
+  @include media(desktop) {
+    display: none;
+  }
+}
+
+.system-bottom-list {
+  padding: 40px 32px;
+  background-image: url(../img/system/system-outline-mob.png);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: contain;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+
+  @include media(desktop) {
+    padding: 64px 0;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: start;
+    background-image: url(../img/system/system-outline-desk.png);
+  }
+}
+
+.system-bottom-item {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  @include media(desktop) {
+    width: 100%;
+    max-width: 248px;
+  }
+}
+
+.system-bottom-item-number {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 1.2;
+  letter-spacing: 0.04em;
+  color: #fefefe;
+
+  @include media(desktop) {
+    font-size: 52px;
+  }
+}
+
+.system-bottom-item-text {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.4;
+  text-transform: uppercase;
+  color: #fefefe;
+
+  @include media(desktop) {
+    font-size: 18px;
   }
 }

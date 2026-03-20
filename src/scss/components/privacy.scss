@@ -1,11 +1,5 @@
-.privacy-body {
-  .header-bg-wrapper {
-    background: none;
-  }
-}
-
 .policy-section {
-  background: #00070c;
+  background: #fff;
   padding-top: 112px;
   padding-bottom: 60px;
 
@@ -16,40 +10,39 @@
 }
 
 .policy-main-title {
-  font-family: 'Inter', sans-serif;
+  font-family: 'Manrope', sans-serif;
   font-weight: 600;
-  font-size: 24px;
-  line-height: 1.4;
+  font-size: 32px;
+  line-height: 1.2;
   letter-spacing: 0.04em;
-  text-transform: uppercase;
   text-align: center;
-  color: #fff;
+  color: #404040;
   margin-bottom: 40px;
 
   @include media(desktop) {
-    font-size: 32px;
+    font-size: 52px;
   }
 }
 
 .policy-title {
-  font-family: 'Inter', sans-serif;
-  font-weight: 500;
-  font-size: 18px;
-  line-height: 1.8;
-  color: #fff;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.4;
+  color: #404040;
   margin-bottom: 16px;
 
   @include media(desktop) {
-    font-size: 20px;
+    font-size: 24px;
   }
 }
 
 .policy-text {
-  font-family: 'Inter', sans-serif;
+  font-family: 'Manrope', sans-serif;
   font-weight: 400;
   font-size: 16px;
-  line-height: 1.8;
-  color: #fff;
+  line-height: 1.4;
+  color: #404040;
 
   &:not(:last-child) {
     margin-bottom: 16px;
@@ -66,11 +59,11 @@
 }
 
 .policy-item {
-  font-family: 'Inter', sans-serif;
+  font-family: 'Manrope', sans-serif;
   font-weight: 400;
   font-size: 16px;
-  line-height: 1.8;
-  color: #fff;
+  line-height: 1.4;
+  color: #404040;
   margin-bottom: 8px;
 
   &:last-child {
@@ -83,10 +76,10 @@
 }
 
 .policy-span {
-  color: #a2b9ff;
+  color: #3d6dff;
 }
 
 .policy-link {
-  color: #a2b9ff;
+  color: #3d6dff;
   word-wrap: break-word;
 }

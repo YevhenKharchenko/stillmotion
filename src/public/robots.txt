@@ -3,4 +3,4 @@ Disallow: /admin/
 Disallow: /private/
 Allow: /
 
-Sitemap: https://enginezone.pro/sitemap.xml
+Sitemap: https://stillmotion.pro/sitemap.xml

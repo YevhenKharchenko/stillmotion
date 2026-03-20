@@ -28,20 +28,12 @@
 }
 
 .gallery-title {
-  text-align: center;
-
   @include media(desktop) {
   }
 }
 
 .gallery-subtitle {
-  margin-bottom: 40px;
-
   @include media(desktop) {
-    max-width: 604px;
-    margin-left: auto;
-    margin-right: auto;
-    margin-bottom: 64px;
   }
 }
 
@@ -49,29 +41,16 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 24px;
+  gap: 32px;
 
   @include media(desktop) {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 64px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
   }
 }
 
 .gallery-slide {
   @include media(desktop) {
-    &:nth-child(1) {
-      grid-row: span 2;
-
-      .gallery-img {
-        min-width: 713px;
-      }
-    }
-
-    &:nth-child(2) {
-    }
-
-    &:nth-child(3) {
-    }
   }
 }
