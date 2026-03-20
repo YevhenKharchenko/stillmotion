@@ -4,20 +4,19 @@
 }
 
 .hero-bg-wrapper {
-  padding-top: 564px;
-  padding-bottom: 80px;
+  padding-top: 565px;
+  padding-bottom: 128px;
   max-width: 375px;
   margin-left: auto;
   margin-right: auto;
   background-image: url(../img/hero/hero-bg-mob.jpg);
   background-repeat: no-repeat;
   background-position: top center;
-  background-size: auto;
-  position: relative;
+  background-size: cover;
 
   @include media(desktop) {
-    padding-top: 544px;
-    padding-bottom: 80px;
+    padding-top: 307px;
+    padding-bottom: 245px;
     max-width: 1440px;
     background-image: url(../img/hero/hero-bg-desk.jpg);
   }
@@ -25,90 +24,54 @@
 
 .hero-container {
   @include media(desktop) {
-    padding: 0 80px;
   }
 }
 
 .hero-content-wrapper {
   @include media(desktop) {
-    max-width: 881px;
-    margin-left: auto;
-    margin-right: auto;
-    position: relative;
   }
 }
 
 .hero-main-title {
-  font-family: 'Inter', sans-serif;
-  font-weight: 500;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 600;
   font-size: 42px;
-  line-height: 1.3;
-  letter-spacing: -0.04em;
+  line-height: 1.04;
   text-transform: uppercase;
-  color: #fff;
+  text-align: center;
+  color: #d9ff42;
+  margin-bottom: 10px;
 
   @include media(desktop) {
-    font-size: 72px;
-  }
-}
-
-.hero-top-main-title {
-  margin-left: 17px;
-
-  @include media(desktop) {
-  }
-}
-
-.hero-bottom-main-title {
-  text-align: right;
-
-  @include media(desktop) {
+    font-size: 136px;
+    line-height: 1;
   }
 }
 
 .hero-subtitle {
-  font-family: 'Inter', sans-serif;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 600;
+  font-size: 26px;
+  line-height: 1.28;
+  text-transform: uppercase;
+  text-align: center;
+  color: #404040;
+  margin-bottom: 10px;
+
+  @include media(desktop) {
+    font-size: 62px;
+  }
+}
+
+.hero-text {
+  font-family: 'Manrope', sans-serif;
   font-weight: 400;
   font-size: 16px;
-  line-height: 1.8;
-  color: #fff;
-  max-width: 292px;
-  margin-left: auto;
+  line-height: 1.4;
+  text-align: center;
+  color: #404040;
 
   @include media(desktop) {
     font-size: 18px;
-    max-width: 287px;
-    position: absolute;
-    top: 15px;
-    right: 77px;
-  }
-}
-
-.hero-side-text-wrapper {
-  display: flex;
-  flex-direction: column-reverse;
-  align-items: center;
-  gap: 110px;
-  position: absolute;
-  top: 96px;
-  left: -8px;
-
-  @include media(desktop) {
-    top: auto;
-    bottom: 24px;
-    left: 60px;
-  }
-}
-
-.hero-side-text {
-  font-family: 'Inter', sans-serif;
-  font-weight: 400;
-  font-size: 14px;
-  line-height: 1.2;
-  letter-spacing: 0.02em;
-  color: #dfdfdf;
-  transform: rotate(-90deg);
-
-  @include media(desktop) {
   }
 }

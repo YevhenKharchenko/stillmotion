@@ -1,5 +1,5 @@
 .footer {
-  background: #00070c;
+  background: #404040;
   padding-top: 60px;
   padding-bottom: 60px;
 
@@ -35,16 +35,16 @@
 }
 
 .footer-link {
-  font-family: 'Inter', sans-serif;
-  font-weight: 500;
-  font-size: 18px;
-  line-height: 1.8;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.4;
   text-align: center;
-  color: #fff;
+  color: #fefefe;
   transition: color 0.3s ease-in-out;
 
   @include media(desktop) {
-    font-size: 20px;
+    font-size: 18px;
   }
 
   &:hover,
@@ -53,12 +53,12 @@
 }
 
 .footer-text {
-  font-family: 'Inter', sans-serif;
+  font-family: 'Manrope', sans-serif;
   font-weight: 400;
   font-size: 16px;
-  line-height: 1.8;
+  line-height: 1.4;
   text-align: center;
-  color: #dfdfdf;
+  color: #fefefe;
 
   @include media(desktop) {
     font-size: 18px;

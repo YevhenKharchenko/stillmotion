@@ -1,5 +1,5 @@
 .cookie-banner-section {
-  background: #4c4c4c;
+  background: #eeeede;
   padding: 40px 16px;
   width: 100%;
   max-width: 375px;
@@ -26,16 +26,16 @@
 }
 
 .cookie-banner-text {
-  font-family: 'Inter', sans-serif;
-  font-weight: 500;
-  font-size: 18px;
-  line-height: 1.8;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.4;
   text-align: center;
-  color: #f2f2f2;
+  color: #2a2a2a;
   margin-bottom: 20px;
 
   @include media(desktop) {
-    font-size: 20px;
+    font-size: 18px;
     text-align: left;
     max-width: 808px;
     margin-bottom: 0;
@@ -60,16 +60,14 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #87daf6;
+  background: #40d56a;
   padding: 16px 32px;
-  border-radius: 16px;
-  font-family: 'Inter', sans-serif;
-  font-weight: 400;
+  border-radius: 8px;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 500;
   font-size: 16px;
-  line-height: 1.16;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: #2d2d2d;
+  line-height: 1.5;
+  color: #404040;
   width: 100%;
   max-width: 343px;
   transition: background 0.3s ease-in-out;
@@ -77,7 +75,7 @@
   &:hover,
   &:focus,
   &:active {
-    background: #7cc0d7;
+    background: #30c85b;
   }
 
   @include media(desktop) {
@@ -90,15 +88,13 @@
   align-items: center;
   justify-content: center;
   padding: 15px 31px;
-  border: 1px solid #fff;
-  border-radius: 16px;
-  font-family: 'Inter', sans-serif;
-  font-weight: 400;
+  border: 1px solid #404040;
+  border-radius: 8px;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 500;
   font-size: 16px;
-  line-height: 1.16;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: #fff;
+  line-height: 1.5;
+  color: #404040;
   width: 100%;
   max-width: 343px;
   transition:
@@ -108,8 +104,8 @@
   &:hover,
   &:focus,
   &:active {
-    background: #fff;
-    color: #3f3f3f;
+    background: #555;
+    color: #fefefe;
   }
 
   @include media(desktop) {
