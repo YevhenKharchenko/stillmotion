@@ -1,0 +1,641 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stillmotion</title>
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://stillmotion.pro" />
+    <link rel="icon" type="image/png" href="/stillmotion/favicon.png" />
+    
+    <script type="module" crossorigin src="/stillmotion/commonHelpers3.js"></script>
+    <link rel="modulepreload" crossorigin href="/stillmotion/assets/header-5584e5de.js">
+    <link rel="stylesheet" href="/stillmotion/assets/header-755b6a5c.css">
+  </head>
+  <body>
+    <header class="header">
+  <div class="header-bg-wrapper">
+    <div class="container header-container">
+      <nav class="nav">
+        <a class="header-logo-link" href="./">
+          <img
+            class="header-logo-img"
+            src="data:image/png;base64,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"
+            alt="Logo"
+            width="63"
+            height="40"
+        /></a>
+        <ul class="nav-list">
+          <li class="nav-list-item">
+            <a class="nav-list-link" href="./index.html#gameplay">Mechanics</a>
+          </li>
+          <li class="nav-list-item">
+            <a class="nav-list-link" href="./index.html#system"
+              >Balance System</a
+            >
+          </li>
+          <li class="nav-list-item">
+            <a class="nav-list-link" href="./index.html#levels">Levels</a>
+          </li>
+          <li class="nav-list-item">
+            <a class="nav-list-link" href="./index.html#features">Features</a>
+          </li>
+          <li class="nav-list-item">
+            <a class="nav-list-link" href="./index.html#gallery">Gallery</a>
+          </li>
+          <li class="nav-list-item">
+            <a class="nav-list-link" href="./index.html#faq">FAQ</a>
+          </li>
+          <li class="nav-list-item">
+            <a class="nav-list-link" href="./index.html#contact">Contact</a>
+          </li>
+        </ul>
+        <button class="nav-btn" type="button" aria-label="Open mobile menu">
+          <svg class="menu-icon" width="40" height="40">
+            <use href="/stillmotion/assets/sprite-09faf4e1.svg#icon-menu"></use>
+          </svg>
+        </button>
+        <button class="close-btn" type="button" aria-label="Close mobile menu">
+          <svg class="close-icon" width="40" height="40">
+            <use href="/stillmotion/assets/sprite-09faf4e1.svg#icon-close"></use>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </div>
+</header>
+
+    <div class="context-menu">
+  <div class="container context-container">
+    <nav class="context-nav">
+      <ul class="context-nav-list">
+        <li class="context-list-item">
+          <a class="context-list-link" href="./index.html#gameplay"
+            >Mechanics</a
+          >
+        </li>
+        <li class="context-list-item">
+          <a class="context-list-link" href="./index.html#system"
+            >Balance System</a
+          >
+        </li>
+        <li class="context-list-item">
+          <a class="context-list-link" href="./index.html#levels">Levels</a>
+        </li>
+        <li class="context-list-item">
+          <a class="context-list-link" href="./index.html#features">Features</a>
+        </li>
+        <li class="context-list-item">
+          <a class="context-list-link" href="./index.html#gallery">Gallery</a>
+        </li>
+        <li class="context-list-item">
+          <a class="context-list-link" href="./index.html#faq">FAQ</a>
+        </li>
+        <li class="context-list-item">
+          <a class="context-list-link" href="./index.html#contact">Contact</a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</div>
+
+    <main>
+      <section class="section hero-section" id="home">
+  <div class="hero-bg-wrapper">
+    <div class="container hero-container">
+      <div class="hero-content-wrapper">
+        <h1 class="hero-main-title">master motion</h1>
+        <p class="hero-subtitle">by Holding Still.</p>
+        <p class="hero-text">Balance the drift. Control the force.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="section gameplay-section" id="gameplay">
+  <div class="gameplay-bg-wrapper">
+    <div class="container gameplay-container">
+      <div class="gameplay-content-wrapper">
+        <div class="gameplay-text-wrapper">
+          <h2 class="section-title gameplay-title">Mechanics</h2>
+          <p class="section-subtitle gameplay-subtitle">
+            Core concept: stabilizing motion through counterbalance.
+          </p>
+          <ul class="gameplay-list">
+            <li class="gameplay-list-item">
+              <p class="gameplay-item-number">01</p>
+              <p class="gameplay-item-text">Rotating platforms</p>
+            </li>
+            <li class="gameplay-list-item">
+              <p class="gameplay-item-number">02</p>
+              <p class="gameplay-item-text">Suspended weighted nodes</p>
+            </li>
+            <li class="gameplay-list-item">
+              <p class="gameplay-item-number">03</p>
+              <p class="gameplay-item-text">Pivot-based beams</p>
+            </li>
+            <li class="gameplay-list-item">
+              <p class="gameplay-item-number">04</p>
+              <p class="gameplay-item-text">Floating modular structures</p>
+            </li>
+            <li class="gameplay-list-item">
+              <p class="gameplay-item-number">05</p>
+              <p class="gameplay-item-text">Gravity anchor points</p>
+            </li>
+          </ul>
+        </div>
+        <div class="gameplay-text-container">
+          <p class="gameplay-text">
+            Instead of pushing objects directly, players reposition force
+            anchors that redistribute weight and stabilize tilt.
+          </p>
+          <p class="gameplay-text">
+            The environment constantly reacts to micro-adjustments.
+          </p>
+          <p class="gameplay-text">
+            Visual feedback is smooth and fluid, never abrupt. Every interaction
+            subtly shifts the balance of the entire structure. Players must
+            observe motion, anticipate momentum, and carefully place anchors to
+            guide the system back into equilibrium.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="section system-section" id="system">
+  <div class="system-bg-wrapper">
+    <div class="container system-container">
+      <div class="system-content-wrapper">
+        <h2 class="section-title system-title">Balance System</h2>
+        <p class="section-subtitle system-subtitle">
+          The main thing driving everything is this balance simulation that's
+          constantly running in the background.
+        </p>
+        <ul class="system-list">
+          <li class="system-list-item">
+            <div class="system-icon-wrapper">
+              <svg class="system-icon" width="30" height="30">
+                <use href="/stillmotion/assets/sprite-09faf4e1.svg#icon-system1"></use>
+              </svg>
+            </div>
+            <h3 class="system-item-title">Center of Mass</h3>
+            <p class="system-item-text">
+              See the “heart” of each structure and understand how its weight
+              affects movement. Position yourself carefully to influence balance
+              without destabilizing it.
+            </p>
+          </li>
+          <li class="system-list-item">
+            <div class="system-icon-wrapper">
+              <svg class="system-icon" width="30" height="30">
+                <use href="/stillmotion/assets/sprite-09faf4e1.svg#icon-system2"></use>
+              </svg>
+            </div>
+            <h3 class="system-item-title">Force Direction</h3>
+            <p class="system-item-text">
+              Visual indicators show where forces push and pull. Reading these
+              lines lets you anticipate motion and adjust your strategy in real
+              time.
+            </p>
+          </li>
+          <li class="system-list-item">
+            <div class="system-icon-wrapper">
+              <svg class="system-icon" width="30" height="30">
+                <use href="/stillmotion/assets/sprite-09faf4e1.svg#icon-system3"></use>
+              </svg>
+            </div>
+            <h3 class="system-item-title">Stress Visualization</h3>
+            <p class="system-item-text">
+              Weak points and tension are highlighted so you can prevent
+              collapse. Learn where to apply gentle corrections for maximum
+              stability.
+            </p>
+          </li>
+          <li class="system-list-item">
+            <div class="system-icon-wrapper">
+              <svg class="system-icon" width="30" height="30">
+                <use href="/stillmotion/assets/sprite-09faf4e1.svg#icon-system4"></use>
+              </svg>
+            </div>
+            <h3 class="system-item-title">Counterforces</h3>
+            <p class="system-item-text">
+              Apply subtle pushes and pulls to guide objects. Your touch is
+              precise, allowing structures to sway naturally without losing
+              equilibrium.
+            </p>
+          </li>
+        </ul>
+        <div class="system-bottom-wrapper">
+          <p class="system-bottom-text">
+            Every interaction in Driftstill matters. From subtle pushes and
+            pulls to adjusting rotational forces, each action affects the
+            delicate balance of the structures around you.
+          </p>
+          <ul class="system-bottom-list">
+            <li class="system-bottom-item">
+              <p class="system-bottom-item-number">100%</p>
+              <p class="system-bottom-item-text">
+                Real-time balance simulation
+              </p>
+            </li>
+            <li class="system-bottom-item">
+              <p class="system-bottom-item-number">4+</p>
+              <p class="system-bottom-item-text">
+                gravity, counterforces, rotation, pivots.
+              </p>
+            </li>
+            <li class="system-bottom-item">
+              <p class="system-bottom-item-number">12+</p>
+              <p class="system-bottom-item-text">
+                Challenging levels with multi-pivot systems
+              </p>
+            </li>
+            <li class="system-bottom-item">
+              <p class="system-bottom-item-number">100%</p>
+              <p class="system-bottom-item-text">
+                Endless ways to stabilize and find your balance.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="section levels-section" id="levels">
+  <div class="levels-bg-wrapper">
+    <div class="container levels-container">
+      <h2 class="section-title levels-title">Levels</h2>
+      <p class="section-subtitle levels-subtitle">
+        As you progress, things get trickier because there are more moving parts
+        to balance, not because you have to do it faster.
+      </p>
+      <div class="levels-content-wrapper">
+        <div class="levels-top-wrapper">
+          <p class="levels-top-title">Structure Types:</p>
+          <ul class="levels-list">
+            <li class="levels-list-item">
+              <p class="levels-item-text">Single-platform stabilization</p>
+            </li>
+            <li class="levels-list-item">
+              <p class="levels-item-text">Dual-beam counterweight systems</p>
+            </li>
+            <li class="levels-list-item">
+              <p class="levels-item-text">Multi-layer floating assemblies</p>
+            </li>
+            <li class="levels-list-item">
+              <p class="levels-item-text">Rotational cascade structures</p>
+            </li>
+            <li class="levels-list-item">
+              <p class="levels-item-text">
+                Complex suspended architectural forms
+              </p>
+            </li>
+          </ul>
+        </div>
+        <div class="levels-bottom-wrapper">
+          <p class="levels-bottom-title">Visual Environments</p>
+          <p class="levels-bottom-text">
+            Explore a variety of floating worlds, from open sky platforms that
+            feel boundless, to minimalistic voids with abstract geometries,
+            structured geometric chambers, and serene high-altitude zones. Each
+            environment enhances the sense of weightless motion and delicate
+            balance.
+          </p>
+          <ul class="levels-bottom-list">
+            <li class="levels-bottom-item">
+              <p class="levels-bottom-item-text">Floating</p>
+            </li>
+            <li class="levels-bottom-item">
+              <p class="levels-bottom-item-text">Airy</p>
+            </li>
+            <li class="levels-bottom-item">
+              <p class="levels-bottom-item-text">Minimal</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="section features-section" id="features">
+  <div class="features-bg-wrapper">
+    <div class="container features-container">
+      <h2 class="section-title features-title">Features</h2>
+      <p class="section-subtitle features-subtitle">
+        Physics that actually respond to your changes as you make them.
+        Everything in the game pushes you to make tiny, thoughtful tweaks and
+        really understand how things relate to each other in 3D space.
+      </p>
+      <div class="features-content-wrapper">
+        <ul class="features-list">
+          <li class="features-list-item">
+            <div class="features-icon-wrapper">
+              <svg class="features-icon" width="30" height="30">
+                <use href="/stillmotion/assets/sprite-09faf4e1.svg#icon-features1"></use>
+              </svg>
+            </div>
+            <p class="features-item-text">Interactive gravity anchor system</p>
+          </li>
+          <li class="features-list-item">
+            <div class="features-icon-wrapper">
+              <svg class="features-icon" width="30" height="30">
+                <use href="/stillmotion/assets/sprite-09faf4e1.svg#icon-features2"></use>
+              </svg>
+            </div>
+            <p class="features-item-text">Clear center-of-mass visualization</p>
+          </li>
+          <li class="features-list-item">
+            <div class="features-icon-wrapper">
+              <svg class="features-icon" width="30" height="30">
+                <use href="/stillmotion/assets/sprite-09faf4e1.svg#icon-features3"></use>
+              </svg>
+            </div>
+            <p class="features-item-text">Progressive structural complexity</p>
+          </li>
+          <li class="features-list-item">
+            <div class="features-icon-wrapper">
+              <svg class="features-icon" width="30" height="30">
+                <use href="/stillmotion/assets/sprite-09faf4e1.svg#icon-features4"></use>
+              </svg>
+            </div>
+            <p class="features-item-text">
+              Minimalist floating environment design
+            </p>
+          </li>
+          <li class="features-list-item">
+            <div class="features-icon-wrapper">
+              <svg class="features-icon" width="30" height="30">
+                <use href="/stillmotion/assets/sprite-09faf4e1.svg#icon-features5"></use>
+              </svg>
+            </div>
+            <p class="features-item-text">
+              Smooth motion transitions and tilt animations
+            </p>
+          </li>
+          <li class="features-list-item">
+            <div class="features-icon-wrapper">
+              <svg class="features-icon" width="30" height="30">
+                <use href="/stillmotion/assets/sprite-09faf4e1.svg#icon-features6"></use>
+              </svg>
+            </div>
+            <p class="features-item-text">Structured level-based progression</p>
+          </li>
+        </ul>
+        <picture>
+          <source
+            srcset="/stillmotion/assets/features-img-desk-e477f38a.png "
+            media="(min-width: 1440px)"
+            width="640"
+            height="614" />
+          <source
+            srcset="/stillmotion/assets/features-img-mob-3aaccd49.png "
+            width="343"
+            height="329" />
+          <img
+            class="features-img"
+            src="/stillmotion/assets/features-img-mob-3aaccd49.png"
+            alt="Screenshot of the game"
+            width="343"
+            height="329"
+            loading="lazy"
+        /></picture>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="gallery-section section" id="gallery">
+  <div class="gallery-bg-wrapper">
+    <div class="container gallery-container">
+      <div class="gallery-content-wrapper">
+        <h2 class="section-title gallery-title">Gallery</h2>
+        <p class="section-subtitle gallery-subtitle">Controlled Instability</p>
+        <ul class="gallery-list">
+          <li class="gallery-slide">
+            <picture>
+              <source
+                srcset="/stillmotion/assets/gallery-img1-desk-104dadc3.png "
+                media="(min-width: 1440px)"
+                width="1312"
+                height="496" />
+              <source
+                srcset="/stillmotion/assets/gallery-img1-mob-35706b09.png "
+                width="343"
+                height="496" />
+              <img
+                class="gallery-img"
+                src="/stillmotion/assets/gallery-img1-mob-35706b09.png"
+                alt="Screenshot of the game"
+                width="343"
+                height="496"
+                loading="lazy"
+            /></picture>
+          </li>
+          <li class="gallery-slide">
+            <picture>
+              <source
+                srcset="/stillmotion/assets/gallery-img2-desk-870a0121.png "
+                media="(min-width: 1440px)"
+                width="640"
+                height="496" />
+              <source
+                srcset="/stillmotion/assets/gallery-img2-mob-b12f52cb.png "
+                width="343"
+                height="496" />
+              <img
+                class="gallery-img"
+                src="/stillmotion/assets/gallery-img2-mob-b12f52cb.png"
+                alt="Screenshot of the game"
+                width="343"
+                height="496"
+                loading="lazy"
+            /></picture>
+          </li>
+          <li class="gallery-slide">
+            <picture>
+              <source
+                srcset="/stillmotion/assets/gallery-img3-desk-1a086c40.png "
+                media="(min-width: 1440px)"
+                width="640"
+                height="496" />
+              <source
+                srcset="/stillmotion/assets/gallery-img3-mob-7a46cc2c.png "
+                width="343"
+                height="496" />
+              <img
+                class="gallery-img"
+                src="/stillmotion/assets/gallery-img3-mob-7a46cc2c.png"
+                alt="Screenshot of the game"
+                width="343"
+                height="496"
+                loading="lazy"
+            /></picture>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="section faq-section" id="faq">
+  <div class="faq-bg-wrapper">
+    <div class="container faq-container">
+      <div class="faq-content-wrapper">
+        <div class="faq-text-wrapper">
+          <h2 class="section-title faq-title">FAQ</h2>
+          <p class="section-subtitle faq-subtitle">
+            Got questions? Here we answer the most common inquiries about
+            Driftstill, from gameplay mechanics to level design and visual
+            environments.
+          </p>
+          <ul class="faq-list">
+            <li class="faq-list-item">
+              <button class="faq-top-text-btn">
+                <span class="faq-btn-text"
+                  >Is Driftstill a fast-paced puzzle game?</span
+                >
+                <span class="faq-toggle-symbol"
+                  ><svg class="faq-icon" width="24" height="24">
+                    <use href="/stillmotion/assets/sprite-09faf4e1.svg#icon-plus"></use></svg
+                ></span>
+              </button>
+              <p class="faq-bottom-text">
+                No. It focuses on precision and controlled balance rather than
+                speed.
+              </p>
+            </li>
+            <li class="faq-list-item">
+              <button class="faq-top-text-btn">
+                <span class="faq-btn-text">Is there real-time physics?</span>
+                <span class="faq-toggle-symbol"
+                  ><svg class="faq-icon" width="24" height="24">
+                    <use href="/stillmotion/assets/sprite-09faf4e1.svg#icon-plus"></use></svg
+                ></span>
+              </button>
+              <p class="faq-bottom-text">
+                Yes. Motion continuously responds to player adjustments.
+              </p>
+            </li>
+            <li class="faq-list-item">
+              <button class="faq-top-text-btn">
+                <span class="faq-btn-text">Are there time limits?</span>
+                <span class="faq-toggle-symbol"
+                  ><svg class="faq-icon" width="24" height="24">
+                    <use href="/stillmotion/assets/sprite-09faf4e1.svg#icon-plus"></use></svg
+                ></span>
+              </button>
+              <p class="faq-bottom-text">
+                Only in advanced levels with stability windows.
+              </p>
+            </li>
+            <li class="faq-list-item">
+              <button class="faq-top-text-btn">
+                <span class="faq-btn-text"
+                  >Does difficulty increase through speed?</span
+                >
+                <span class="faq-toggle-symbol"
+                  ><svg class="faq-icon" width="24" height="24">
+                    <use href="/stillmotion/assets/sprite-09faf4e1.svg#icon-plus"></use></svg
+                ></span>
+              </button>
+              <p class="faq-bottom-text">
+                No. It increases through structural complexity.
+              </p>
+            </li>
+            <li class="faq-list-item">
+              <button class="faq-top-text-btn">
+                <span class="faq-btn-text">Can players retry levels?</span>
+                <span class="faq-toggle-symbol"
+                  ><svg class="faq-icon" width="24" height="24">
+                    <use href="/stillmotion/assets/sprite-09faf4e1.svg#icon-plus"></use></svg
+                ></span>
+              </button>
+              <p class="faq-bottom-text">
+                Yes. Each level can be replayed to improve stabilization
+                efficiency.
+              </p>
+            </li>
+          </ul>
+        </div>
+        <picture>
+          <source
+            srcset="/stillmotion/assets/faq-img-desk-0d972598.png "
+            media="(min-width: 1440px)"
+            width="720"
+            height="598" />
+          <source srcset="/stillmotion/assets/faq-img-mob-fe27fd81.png " width="343" height="285" />
+          <img
+            class="faq-img"
+            src="/stillmotion/assets/faq-img-mob-fe27fd81.png"
+            alt="Screenshot of the game"
+            width="343"
+            height="285"
+            loading="lazy"
+        /></picture>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="section contact-section" id="contact">
+  <div class="contact-bg-wrapper">
+    <div class="container contact-container">
+      <div class="contact-content-wrapper">
+        <div class="contact-text-wrapper">
+          <h2 class="section-title contact-title">Contact</h2>
+          <a href="mailto:info@stillmotion.pro" class="contact-link">
+            <span class="contact-btn-span">info@stillmotion.pro</span>
+            <svg class="arrow-icon" width="24" height="24">
+              <use href="/stillmotion/assets/sprite-09faf4e1.svg#icon-arrow"></use>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    </main>
+    <footer class="footer" id="footer">
+  <div class="container footer-container">
+    <nav class="footer-nav">
+      <ul class="footer-list">
+        <li class="footer-list-item">
+          <a class="footer-link" href="./privacy-policy.html">Privacy Policy</a>
+        </li>
+        <li class="footer-list-item">
+          <a class="footer-link" href="./terms-and-conditions.html"
+            >Terms and Conditions</a
+          >
+        </li>
+        <li class="footer-list-item">
+          <a class="footer-link" href="./cookies-policy.html">Cookies Policy</a>
+        </li>
+      </ul>
+    </nav>
+    <p class="footer-text">© 2026 — All rights reserved. stillmotion.pro</p>
+  </div>
+</footer>
+
+    <section id="cookie-banner" class="cookie-banner-section">
+  <div class="cookie-banner-wrapper">
+    <p class="cookie-banner-text">
+      We use cookies to enhance your experience while using our website. By
+      continuing to use this site, you consent to our use of cookies.
+    </p>
+    <div class="cookie-banner-buttons">
+      <button class="cookie-accept-btn" id="cookie-accept">Accept</button>
+      <button class="cookie-decline-btn" id="cookie-decline">Reject</button>
+    </div>
+  </div>
+</section>
+
+
+    
+  </body>
+</html>
